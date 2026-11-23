@@ -1,0 +1,11 @@
+# Laptop (CPU only): pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# Lab (CUDA):        pip install torch torchvision   (or use the lab's preinstalled PyTorch)
+torch
+torchvision
+numpy
+pandas
+matplotlib
+pillow
+scikit-image
+lpips
+jupyter
