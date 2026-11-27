@@ -7,6 +7,9 @@
 #unzip -q DIV2K_valid_HR.zip
 # unzip -q DIV2K_valid_LR_x8.zip
 
+# jupyter nbconvert --to notebook --execute dip_super_resolution.ipynb \
+#        --output dip_super_resolution_run.ipynb --ExecutePreprocessor.timeout=-1 \
+#        --ExecutePreprocessor.kernel_name=python3
 
 torch
 torchvision
